@@ -1566,6 +1566,7 @@
 
 ## mcp-server 
 
+- [Ulef1005/brick-work](https://github.com/Ulef1005/brick-work) - The workbench for your brick collection. Free and self-hosted.
 - [rxolve/zpup](https://github.com/rxolve/zpup) - Describe a small 3D scene as JSON and get a flat SVG picture of it from any angle. Inspired by Zdog.
 - [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team's whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [shaongitbd/doory](https://github.com/shaongitbd/doory) - Open source canva alternative
@@ -2809,6 +2810,9 @@
 
 ## self-hosted 
 
+- [dellarb/registreasy](https://github.com/dellarb/registreasy) - Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.
+- [Ulef1005/brick-work](https://github.com/Ulef1005/brick-work) - The workbench for your brick collection. Free and self-hosted.
+- [itemizedapp/itemized](https://github.com/itemizedapp/itemized) - Self-hosted household inventory management, expiration tracking, barcode scanning, push notifications, and universal QR label printing.
 - [SkyloveQiu/unitseek-mdm](https://github.com/SkyloveQiu/unitseek-mdm) - Lightweight, self-hosted Android Enterprise device manager.
 - [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) - Free, self-hosted control panel for Minecraft servers on Docker — modpacks, backups, schedules, live map, player analytics. Your whole panel is one folder.
 - [Concept211/Litewarden](https://github.com/Concept211/Litewarden) - Fast, lightweight password manager extension for self-hosted Vaultwarden (beta). Chrome, Brave and Edge. Autofill, 2FA codes, PIN unlock. Free and open source (GPLv3).
