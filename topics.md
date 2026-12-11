@@ -733,6 +733,7 @@
 
 ## docker 
 
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
 - [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) - Free, self-hosted control panel for Minecraft servers on Docker — modpacks, backups, schedules, live map, player analytics. Your whole panel is one folder.
 - [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team's whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [Mafyuh/iac](https://github.com/Mafyuh/iac) - GitOps-driven Infrastructure as Code for my homelab
@@ -1618,6 +1619,7 @@
 
 ## music 
 
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
 - [suitux/Tagr](https://github.com/suitux/Tagr) - Self-hosted web app for browsing, playing, and editing    music file metadata. Features a three-panel UI to navigate       your library, listen to tracks, and write tag changes directly    back to aud
 - [dhonus/jellyfin-tui](https://github.com/dhonus/jellyfin-tui) - 🪼 Modern music streaming client for the terminal
 - [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) - Download and listen to your music, playlists, and podcasts, along with album art and metadata
@@ -1785,6 +1787,7 @@
 
 ## others 
 
+- [greenlogles/fileyard](https://github.com/greenlogles/fileyard) - 
 - [traviscross/mtr](https://github.com/traviscross/mtr) - Official repository for mtr, a network diagnostic tool
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 - [Roobyx/mish](https://github.com/Roobyx/mish) - 
@@ -2810,6 +2813,8 @@
 
 ## self-hosted 
 
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
+- [Cerothen/CMDdy](https://github.com/Cerothen/CMDdy) - Self-hosted web UI for managing Caddy: sites, routes, TLS certificates, access control, WAF and threat blocking, monitoring, and custom Caddy builds.
 - [dellarb/registreasy](https://github.com/dellarb/registreasy) - Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.
 - [Ulef1005/brick-work](https://github.com/Ulef1005/brick-work) - The workbench for your brick collection. Free and self-hosted.
 - [itemizedapp/itemized](https://github.com/itemizedapp/itemized) - Self-hosted household inventory management, expiration tracking, barcode scanning, push notifications, and universal QR label printing.
@@ -2839,7 +2844,7 @@
 - [logtide-dev/logtide](https://github.com/logtide-dev/logtide) - 🛡️ Open-source observability platform and SIEM. Logs, traces and metrics with OTLP ingestion and Sigma detection rules. Self-hosted, GDPR-ready alternative to Datadog, ELK and Splunk.
 - [alam00000/bentopdf](https://github.com/alam00000/bentopdf) - The Privacy First PDF Toolkit
 - [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) - Krawl is a customizable, lightweight, cloud-native web deception server and anti-crawler that creates fake web applications with low-hanging vulnerabilities using realistic, randomly generated decoy d
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) - Your Self-Hosted Knowledge Base
 - [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) - AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex
 - [scanopy/scanopy](https://github.com/scanopy/scanopy) - Network diagrams that update themselves
@@ -3195,7 +3200,7 @@
 
 ## vpn 
 
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [DefGuard/defguard](https://github.com/DefGuard/defguard) - Zero-Trust access management with true WireGuard® 2FA/MFA
 - [sandialabs/wiretap](https://github.com/sandialabs/wiretap) - Wiretap is a transparent, VPN-like proxy server that tunnels traffic via WireGuard and requires no special privileges to run.
 - [windtf/wireproxy](https://github.com/windtf/wireproxy) - Wireguard client that exposes itself as a socks5 proxy
