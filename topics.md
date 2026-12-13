@@ -733,7 +733,7 @@
 
 ## docker 
 
-- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) - Free, self-hosted control panel for Minecraft servers on Docker — modpacks, backups, schedules, live map, player analytics. Your whole panel is one folder.
 - [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team's whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [Mafyuh/iac](https://github.com/Mafyuh/iac) - GitOps-driven Infrastructure as Code for my homelab
@@ -1619,7 +1619,7 @@
 
 ## music 
 
-- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [suitux/Tagr](https://github.com/suitux/Tagr) - Self-hosted web app for browsing, playing, and editing    music file metadata. Features a three-panel UI to navigate       your library, listen to tracks, and write tag changes directly    back to aud
 - [dhonus/jellyfin-tui](https://github.com/dhonus/jellyfin-tui) - 🪼 Modern music streaming client for the terminal
 - [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) - Download and listen to your music, playlists, and podcasts, along with album art and metadata
@@ -2813,7 +2813,7 @@
 
 ## self-hosted 
 
-- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [Cerothen/CMDdy](https://github.com/Cerothen/CMDdy) - Self-hosted web UI for managing Caddy: sites, routes, TLS certificates, access control, WAF and threat blocking, monitoring, and custom Caddy builds.
 - [dellarb/registreasy](https://github.com/dellarb/registreasy) - Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.
 - [Ulef1005/brick-work](https://github.com/Ulef1005/brick-work) - The workbench for your brick collection. Free and self-hosted.
