@@ -233,7 +233,7 @@
 
 ## Go 
 
-- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - A self-hosted music statistics and listening history for Navidrome, Spotify, Tidal and more.
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [greenlogles/fileyard](https://github.com/greenlogles/fileyard) - 
 - [Cerothen/CMDdy](https://github.com/Cerothen/CMDdy) - Self-hosted web UI for managing Caddy: sites, routes, TLS certificates, access control, WAF and threat blocking, monitoring, and custom Caddy builds.
 - [lmmendes/attic](https://github.com/lmmendes/attic) - Self-hosted home inventory management. Track everything. Lose nothing.
