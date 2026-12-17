@@ -319,6 +319,7 @@
 
 ## android 
 
+- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [raiseCatError/meowdisplay](https://github.com/raiseCatError/meowdisplay) - Mac Everywhere, On Whatever Display. MeowDisplay 2.2: open-source Mac sharing and control on iPhone, iPad and another Mac. Android 2.0 is on Google Play.
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
@@ -1754,7 +1755,7 @@
 
 ## others 
 
-- [greenlogles/fileyard](https://github.com/greenlogles/fileyard) - 
+- [greenlogles/fileyard](https://github.com/greenlogles/fileyard) - A lightweight, self-hosted file server for homelabs. Browse and share the folders you already have from a web UI. One Go binary, no file migration.
 - [traviscross/mtr](https://github.com/traviscross/mtr) - Official repository for mtr, a network diagnostic tool
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 - [Roobyx/mish](https://github.com/Roobyx/mish) - 
