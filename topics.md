@@ -320,7 +320,6 @@
 
 ## android 
 
-- [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [raiseCatError/meowdisplay](https://github.com/raiseCatError/meowdisplay) - Mac Everywhere, On Whatever Display. MeowDisplay 2.2: open-source Mac sharing and control on iPhone, iPad and another Mac. Android 2.0 is on Google Play.
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
@@ -561,6 +560,7 @@
 
 ## cpp 
 
+- [Cherrytree56567/ClientWarden](https://github.com/Cherrytree56567/ClientWarden) - A custom Bitwarden Client that aims to use less resources, look good and be more secure
 - [devicedaw/device](https://github.com/devicedaw/device) - A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.
 - [games-on-whales/wolf](https://github.com/games-on-whales/wolf) - Stream virtual desktops and games running in Docker
 - [bee-san/Ciphey](https://github.com/bee-san/Ciphey) - ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡
@@ -2676,6 +2676,7 @@
 
 ## rust 
 
+- [rustmailer/bichon](https://github.com/rustmailer/bichon) - Bichon – A lightweight, high-performance Rust email archiver with WebUI
 - [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [p-e-w/ternimal](https://github.com/p-e-w/ternimal) - Simulate a lifeform in the terminal
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.
@@ -2774,6 +2775,7 @@
 
 ## self-hosted 
 
+- [rustmailer/bichon](https://github.com/rustmailer/bichon) - Bichon – A lightweight, high-performance Rust email archiver with WebUI
 - [limcrfudeag51/playtrail](https://github.com/limcrfudeag51/playtrail) - Self-hosted listening history, music stats, and yearly recaps for Navidrome, Spotify, Tidal, and more.
 - [Cerothen/CMDdy](https://github.com/Cerothen/CMDdy) - Self-hosted web UI for managing Caddy: sites, routes, TLS certificates, access control, WAF and threat blocking, monitoring, and custom Caddy builds.
 - [dellarb/registreasy](https://github.com/dellarb/registreasy) - Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.
@@ -2976,6 +2978,7 @@
 
 ## swiftui 
 
+- [Cherrytree56567/ClientWarden](https://github.com/Cherrytree56567/ClientWarden) - A custom Bitwarden Client that aims to use less resources, look good and be more secure
 - [bytePatrol/FollowMyFriends](https://github.com/bytePatrol/FollowMyFriends) - Bridge Apple Find My friend locations to Home Assistant via MQTT — native macOS app, no cloud required
 - [momenbasel/PureMac](https://github.com/momenbasel/PureMac) - Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 - [JoshuaShunk/reeve](https://github.com/JoshuaShunk/reeve) - Native SwiftUI app for iOS to monitor, manage, and automate a Proxmox VE homelab.
