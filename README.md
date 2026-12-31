@@ -566,6 +566,7 @@
 
 ## Makefile 
 
+- [Cherrytree56567/ClientWarden](https://github.com/Cherrytree56567/ClientWarden) - A custom Bitwarden Client that aims to use less resources, look good and be more secure
 - [actuino/minecraft2webhooks](https://github.com/actuino/minecraft2webhooks) - A LUA plugin to send Webhook events from a Minecraft virtual world
 
 ## Objective-C 
@@ -975,6 +976,7 @@
 
 ## Rust 
 
+- [rustmailer/bichon](https://github.com/rustmailer/bichon) - Bichon – A lightweight, high-performance Rust email archiver with WebUI
 - [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser
 - [p-e-w/ternimal](https://github.com/p-e-w/ternimal) - Simulate a lifeform in the terminal
